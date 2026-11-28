@@ -1,28 +1,25 @@
 schema: spec-driven
 
 context: |
-  Language: zh
-  All artifacts must be written in zh.
-  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  语言：中文（zh）
+  所有工件必须使用中文编写。
+  OpenSpec 的结构标题（如 ## ADDED Requirements）以及 SHALL/MUST 关键字保留英文。
 
-# Per-artifact rules (optional)
-# Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always state what is out of scope
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+# 按工件设定规则
+rules:
+  design:
+    - 说明每个表的用途与边界，逐个解释非显然字段的业务语义
+    - 说明 API 的资源划分、鉴权与错误模型，并给出决策理由
+    - 不复制完整字段清单，指向实现阶段的 schema / OpenAPI 文件
 
-# Per-operation guidance (optional)
-# Add advisory guidance for how apply and archive work should be conducted.
-# This is separate from artifact rules above.
-# Example:
+# 按操作提供指导（可选）
+# 添加关于 apply 与 archive 如何执行的建议性指导。
+# 与上面的工件规则相互独立。
+# 示例：
 #   operations:
 #     apply:
 #       guidance:
-#         - Keep test summaries concise
+#         - 保持测试摘要简洁
 #     archive:
 #       guidance:
-#         - Summarize the archive outcome before finishing
+#         - 完成前先总结归档结果
