@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+vendor/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs & caches
+*.log
+.cache/
+.tmp/
+tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Coverage & test output
+coverage/
+.nyc_output/
+
+# NOTE: .codebuddy/ is project data — do not ignore it.
+# NOTE: .agents/skills/ and harness skill links are committed as part of governance.
