@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
 import { Button as ArcoButton } from '@arco-design/web-vue'
-import { useAppStore } from '@/stores'
-import { apiGet } from '@/api'
+import { useAppStore } from '@/shared/stores/app'
+import { getHomeStatus } from '../api/homeApi'
 
 const appStore = useAppStore()
 const backendStatus = ref<string>('检查中...')
 
 onMounted(async () => {
   try {
-    const data = await apiGet<{ service: string; status: string }>('/')
+    const data = await getHomeStatus()
     backendStatus.value = `${data.service} ${data.status}`
   } catch {
     backendStatus.value = '后端未连接'

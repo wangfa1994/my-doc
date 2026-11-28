@@ -82,5 +82,6 @@
 - **规范优先**：任何行为变更必须有对应 OpenSpec 变更；禁止"先写代码后补规范"作为常态。
 - **证据优先**：声称"已修复 / 已完成"前，必须给出测试、命令输出或检查结果。
 - **后端规范**：所有后端代码（含后续需求）必须遵循 `docs/governance/backend-conventions.md`；该文件是后端编码约定的唯一事实来源。
+- **前端规范**：所有前端代码（含后续需求）必须遵循 `docs/governance/frontend-conventions.md`；该文件是前端编码约定的唯一事实来源。
 
 项目当前为知识库前后端项目，技术栈与细节待确认；确认后先补充 `docs/governance/constitution.md` 与 `openspec/config.yaml` 的 context，再开始实现。
