@@ -2,7 +2,7 @@
 
 > 本项目的最高治理原则。所有规范、设计、任务与代码实现都必须与之对齐。
 > 修改本文件需经人类伙伴明确确认，并在 OpenSpec 中登记为一次变更。
-> 状态：v0.3.0（草案）—— 知识库项目技术栈尚未确定，以下为通用强制原则，待技术选型后补充具体条款。
+> 状态：v0.4.0 —— 技术栈已锁定（见 `openspec/specs/tech-stack/spec.md`），以下为强制原则与技术基线。
 
 ## 第一条 —— 规范驱动（Spec First）
 
@@ -47,10 +47,16 @@
 - API 契约以 OpenAPI 文件为**单一事实来源**；`design.md` 只引用契约文件路径，并说明资源划分、鉴权与错误模型的决策。
 - 提案阶段可在 `design.md` 中画拟议结构草稿；实现后必须将真相迁移到 schema / OpenAPI 文件，design 中只保留决策说明与路径引用。
 
-## 待补充条款（技术选型后）
+## 技术基线（已锁定）
 
-- 前后端技术栈、语言版本与包管理器
+- 后端：Java 21 + Maven + Spring Boot 3.5.16；第一版为模块化单体，按 `doc-gateway` / `doc-auth` / `doc-business` / `doc-ai` 边界组织，模块间仅通过接口交互。
+- 前端：Vue 3.5 + TypeScript + Arco Design Vue + Pinia + Vue Router + TailwindCSS + Tiptap；Arco 负责组件，Tailwind 仅负责布局与间距。
+- 数据库：PostgreSQL 18.7；Tiptap 内容以 JSON 持久化。
+- API 契约：springdoc-openapi 2.8.x 生成 OpenAPI 3.1 文档，作为 API 结构的单一事实来源，前端据此生成 TypeScript 类型。
+- 认证：Spring Security + JWT；第一版为单体独立模块，未来拆为 `doc-auth` 服务，`doc-gateway` 只做路由、JWT 验签与限流。
+
+## 待补充条款
+
 - 目录结构（`apps/web` / `apps/api` / `packages/` 等）
 - 测试框架、覆盖率阈值与 CI 门禁
-- 具体技术栈下的 schema 工具、migration 机制与 OpenAPI 生成方式
 - 安全、性能与可访问性基线
