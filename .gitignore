@@ -7,10 +7,15 @@ vendor/
 dist/
 build/
 out/
+target/
 .next/
 .nuxt/
 .svelte-kit/
 *.tsbuildinfo
+
+# Local overrides (never commit credentials)
+application-local.yml
+application-local.yaml
 
 # Environment
 .env
