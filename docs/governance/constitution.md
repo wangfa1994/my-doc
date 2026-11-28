@@ -47,6 +47,11 @@
 - API 契约以 OpenAPI 文件为**单一事实来源**；`design.md` 只引用契约文件路径，并说明资源划分、鉴权与错误模型的决策。
 - 提案阶段可在 `design.md` 中画拟议结构草稿；实现后必须将真相迁移到 schema / OpenAPI 文件，design 中只保留决策说明与路径引用。
 
+## 第八条 —— 后端编码约定单一来源
+
+- 后端代码组织与 API 响应约定以 `docs/governance/backend-conventions.md` 为唯一事实来源。
+- 宪法、AGENTS.md、OpenSpec 配置与后续工件只引用该文档，不复制具体规则。
+
 ## 技术基线（已锁定）
 
 - 后端：Java 21 + Maven + Spring Boot 3.5.16；第一版为模块化单体，按 `doc-gateway` / `doc-auth` / `doc-business` / `doc-ai` 边界组织，模块间仅通过接口交互。

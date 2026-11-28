@@ -1,4 +1,4 @@
-package com.mydoc.gateway;
+package com.mydoc.gateway.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

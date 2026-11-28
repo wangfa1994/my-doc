@@ -1,5 +1,5 @@
 /**
- * 共享内核：跨模块通用的配置、工具与基础类型。
- * 模块边界约束见 AGENTS.md 与 docs/governance/constitution.md。
+ * 共享内核：只放跨模块通用工具（util）与统一响应封装（result）。
+ * 不放 DTO、entity 或配置类；配置类按归属放模块 config 或 com.mydoc.config。
  */
 package com.mydoc.common;
