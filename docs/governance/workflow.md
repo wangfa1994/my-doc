@@ -21,6 +21,28 @@
 /openspec-propose <变更名>
 ```
 
+### 变更命名约定
+
+变更名格式为 `NNN-功能名`，其中 `NNN` 是三位全局递增编号（从 `001` 起），功能名用 kebab-case 英文短描述。
+
+```text
+openspec/changes/001-add-kb-search/
+openspec/changes/002-add-folder-tree/
+```
+
+规则：
+
+- **编号三位、全局递增**：位数固定保证字典序 = 数字序；编号只增不复用，即使变更放弃也保留空缺。
+- **功能名 kebab-case 英文**：小写字母、数字、连字符；不要用下划线（CLI 拒绝），避免中文（shell / Git / URL 场景易出问题）。
+- **不要自己写日期**：`openspec archive` 会自动在归档目录名前加当天日期 `YYYY-MM-DD-`，且无选项关闭。手写日期会导致归档后日期重复（如 `2026-11-28-2026-11-28-001-xxx`）。
+
+归档后自然形成"日期 + 序号 + 功能"三段式，按字典序排列即为严格的时间顺序：
+
+```text
+openspec/changes/archive/2026-11-28-001-add-kb-search/
+openspec/changes/archive/2026-11-29-002-add-folder-tree/
+```
+
 生成 `openspec/changes/<name>/`：
 
 | 文件 | 内容 |
