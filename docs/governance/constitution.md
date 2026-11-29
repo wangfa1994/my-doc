@@ -57,6 +57,11 @@
 - 前端代码组织、依赖方向与 API 边界约定以 `docs/governance/frontend-conventions.md` 为唯一事实来源。
 - 宪法、AGENTS.md、OpenSpec 配置与后续工件只引用该文档，不复制具体规则。
 
+## 第十条 —— 需求文档规范单一来源
+
+- 每期（一个功能模块）的细节需求文档以 `docs/governance/requirement-conventions.md` 为唯一写作规范。
+- 宪法、AGENTS.md、OpenSpec 配置与后续工件只引用该文档，不复制具体规则。
+
 ## 技术基线（已锁定）
 
 - 后端：Java 21 + Maven + Spring Boot 3.5.16；第一版为模块化单体，按 `doc-gateway` / `doc-auth` / `doc-business` / `doc-ai` 边界组织，模块间仅通过接口交互。

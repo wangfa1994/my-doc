@@ -6,6 +6,7 @@ context: |
   OpenSpec 的结构标题（如 ## ADDED Requirements）以及 SHALL/MUST 关键字保留英文。
   后端编码必须遵循 docs/governance/backend-conventions.md，该文件是后端约定的唯一事实来源。
   前端编码必须遵循 docs/governance/frontend-conventions.md，该文件是前端约定的唯一事实来源。
+  需求文档必须遵循 docs/governance/requirement-conventions.md，该文件是需求文档写作的唯一事实来源。
 
 # 按工件设定规则
 rules:
